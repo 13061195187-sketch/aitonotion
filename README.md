@@ -26,22 +26,23 @@
 
 ---
 
-## 本地构建与安装到 Chrome
+## 安装到 Chrome（开箱即用，无需安装 npm）
 
-### 1. 安装依赖并构建
+仓库已内置编译好的 `dist/` 插件成品目录，直接拉取即可加载：
+
+### 1. 拉取仓库
 
 ```bash
-npm install
-npm run build
+git clone https://github.com/13061195187-sketch/aitonotion.git
 ```
 
-构建完成后，会在项目根目录生成 `dist/` 文件夹。
+（如果你有修改源码的需求，可在安装 Node.js 后运行 `npm install && npm run build` 重新生成 `dist/`。）
 
 ### 2. 加载到 Chrome 浏览器
 
 1. 打开 Chrome 地址栏输入 `chrome://extensions/` 并回车。
 2. 打开右上角的 **「开发者模式」** 开关。
-3. 点击左上角 **「加载已解压的扩展程序」**，选择本项目的 `dist/` 目录。
+3. 点击左上角 **「加载已解压的扩展程序」**，选择 `aitonotion/dist` 目录。
 4. 建议将 **AI to Notion** 固定到 Chrome 工具栏。打开任意 ChatGPT 或 Gemini 对话页面，点击插件图标即可呼出右侧面板并激活左侧段落勾选框。
 
 ---
